@@ -22,5 +22,11 @@ Ableton Live 12 (Suite) · Maschine MK3 · clavier 88 touches · Max for Live ·
 ## Ma méthode
 Un réglage à la fois, mesuré. Sauvegarde datée avant tout mastering. Jamais de copie d'une mélodie existante.
 
+## Liens
+- SoundCloud : [soundcloud.com/djshekofficiel](https://soundcloud.com/djshekofficiel)
+- Instagram : [@djshekofficiel](https://www.instagram.com/djshekofficiel/)
+- YouTube : [@djshekofficiel](https://www.youtube.com/@djshekofficiel)
+- Facebook : [DJ SHEK](https://www.facebook.com/djshekofficiel)
+
 ---
 *Les sources du studio sont dans un dépôt privé.*
