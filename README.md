@@ -1,6 +1,7 @@
 # DJ SHEK
 
-Producteur et DJ. **House, afro house, amapiano, afro trap.**
+**DJ SHEK STUDIO 2026** — producteur et DJ.
+House, afro house, amapiano, afro trap · Ableton Live · Max for Live · Maschine MK3.
 
 ## Ce que je fais
 - **Production** sous Ableton Live 12 : club house, afro house, amapiano, afro trap, remix et prods originales.
